@@ -4,6 +4,7 @@ This page provides a comprehensive look at the architecture of BridgeCTL, includ
 
 ![image](https://github.com/user-attachments/assets/c2fd656a-d0d4-40ae-92a3-5f61282f492c)
 
+..
 
 # BridgeCTL Design
 ## Overview
